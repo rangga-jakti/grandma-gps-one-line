@@ -32,6 +32,9 @@ def validate(line: str) -> None:
     assert "9 recalculations in" in line, "the escalation count"
     # Payoff last: Grandma wins, the machine loses.
     assert line.endswith("and she is losing."), "payoff last"
+    # Three short beats, each one sentence, no trailing explanation
+    # after the funniest word.
+    assert line.count(".") == 3, "three sentences, three beats"
     assert len(line) == 117, "the final length, no drift"
 
 
